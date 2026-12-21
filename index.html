@@ -4,6 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>The Quotidian: setup and help</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <meta
       name="description"
       content="How to set up The Quotidian, change its settings, and fix it if it gets stuck."
@@ -83,9 +86,33 @@
         color: var(--muted);
         margin: 0 0 1rem;
       }
-      .lede {
-        margin: 0;
+      .def {
+        display: inline-block;
+        margin: 0.25rem 0 0;
+        padding: 0.6rem 1.1rem;
+        border-top: 1px solid var(--rule);
+        border-bottom: 1px solid var(--rule);
+        line-height: 1.5;
+      }
+      .def .word {
+        font-size: 1.1rem;
+      }
+      .def .pron,
+      .def .pos {
         color: var(--muted);
+      }
+      .def .pos {
+        font-style: italic;
+      }
+      .stuck {
+        color: var(--ink);
+        font-size: 1rem;
+      }
+      footer p {
+        margin: 0.5rem 0;
+      }
+      .credits {
+        font-size: 0.95rem;
       }
 
       nav {
@@ -230,7 +257,11 @@
       <header>
         <h1>The Quotidian</h1>
         <p class="sub">a literary clock</p>
-        <p class="lede">quo·tid·i·an /kwōˈtidēən/ adj. occurring every day.</p>
+        <p class="def">
+          <span class="word">quo·tid·i·an</span>
+          <span class="pron">/kwōˈtidēən/</span><br />
+          <span class="pos">adjective</span> occurring every day.
+        </p>
         <nav>
           <a href="#setup">Setting it up</a>
           <a href="#settings">Settings</a>
@@ -241,52 +272,40 @@
       <h2 id="setup">Setting it up</h2>
       <ol>
         <li>
-          Plug it in. It&rsquo;s best to use a timed plug so the battery
-          isn&rsquo;t charging all day: set it to be on for at least 6 hours
-          every day. The clock runs on its battery while the plug is off.
+          Plug it in, and leave it plugged in. It&rsquo;s best to have it on a
+          timed plug to prolong the life of the battery.
         </li>
         <li>
-          Wait a few minutes. If quotes appear, you&rsquo;re done. If you see
-          the e-reader&rsquo;s home screen (book covers and a search bar)
-          instead, it needs your Wi-Fi: go to step 3.
+          If quotes are not yet displaying, wait a few minutes. The e-reader
+          starts up and joins Wi-Fi, and then the quotes appear.
         </li>
         <li>
-          Join your Wi-Fi:
+          If this is your first time setting it up or you have moved to a
+          different location, you likely need to set up Wi-Fi.
           <ol>
             <li>
-              The home screen appears sideways: its top is the left edge of the
-              frame. Tilt your head to the left, or turn the frame a quarter
-              turn clockwise, so the words read normally.
-            </li>
-            <li>
-              Tap near the top of the home screen, then
+              If you see the e-reader&rsquo;s own screen (book covers, a search
+              bar), it shows up sideways: its top is the left edge of the
+              frame. Tap the top of the screen, then
               <span class="ui">All Settings</span>, then
               <span class="ui">Wi-Fi Networks</span>.
             </li>
-            <li>
-              Tap your network&rsquo;s name, type the Wi-Fi password, and tap
-              <span class="ui">Connect</span>.
-            </li>
-            <li>
-              The quotes come back by themselves once it&rsquo;s connected.
-            </li>
+            <li>Then join your network.</li>
+            <li>The quotes come back by themselves once it&rsquo;s connected.</li>
           </ol>
-          If quotes are already showing and you need to change networks, see
-          <a href="#wifi">New Wi-Fi</a>.
         </li>
       </ol>
       <div class="note">
-        If it starts up without Wi-Fi, the home screen stays up for about half
-        an hour so you can join a network. After that the quotes come back on
-        their own. If you didn&rsquo;t finish, open the menu and tap
-        <a href="#wifi">Wi-Fi settings</a> to get the home screen back for
-        another 10 minutes.
+        When it starts up without Wi-Fi, the e-reader&rsquo;s own screen stays up
+        for about half an hour so you can join a network. After that it goes
+        back to showing quotes. If you run out of time, open the menu and tap
+        <a href="#wifi">Wi-Fi settings</a> to bring it back.
       </div>
 
       <h2 id="settings">Settings</h2>
       <p>
-        Hold a finger on the screen for about <strong>2 seconds</strong>, until
-        a menu called <span class="ui">Clock settings</span> appears:
+        Hold a finger on the screen for about <strong>2 seconds</strong>, then
+        let go. A menu opens:
       </p>
       <table>
         <thead>
@@ -298,7 +317,7 @@
         <tbody>
           <tr>
             <td>Brightness</td>
-            <td>How bright the light is in the daytime. Tap &minus; or +.</td>
+            <td>How bright the screen&rsquo;s light is. Tap &minus; or +.</td>
           </tr>
           <tr>
             <td>Black pages</td>
@@ -310,17 +329,13 @@
           <tr>
             <td>Night hours</td>
             <td>
-              <em>On</em>: between the night start and end times, the light uses
-              the Night light level (and black pages turn on, if set to
-              <em>Night</em>). <em>Off</em>: the night settings are grayed out.
+              <em>On</em> dims the light at night (and turns on black pages, if
+              those are set to <em>Night</em>).
             </td>
           </tr>
           <tr>
             <td>Night starts / ends</td>
-            <td>
-              When night begins and ends. Tap &minus; or + to move it 15
-              minutes.
-            </td>
+            <td>When night begins and ends.</td>
           </tr>
           <tr>
             <td>Night light</td>
@@ -329,15 +344,15 @@
           <tr>
             <td>Wi-Fi settings</td>
             <td>
-              Brings up the e-reader&rsquo;s home screen so you can join a
-              network (see <a href="#wifi">New Wi-Fi</a>).
+              Opens the e-reader&rsquo;s own screen so you can join a network
+              (see <a href="#wifi">New Wi-Fi</a>).
             </td>
           </tr>
           <tr>
             <td>Restart</td>
             <td>
               Restarts the clock. Tap it twice (see
-              <a href="#restart">Restart it</a>, below).
+              <a href="#restart">the quick fix</a>).
             </td>
           </tr>
         </tbody>
@@ -354,35 +369,30 @@
       <ol>
         <li>
           <strong>From the menu:</strong> hold a finger on the screen for 2
-          seconds, tap <span class="ui">Restart</span>, then tap the same button
-          again right away (it now says <span class="ui">Tap again</span>).
+          seconds, tap <span class="ui">Restart</span>, then tap it again (it
+          says <span class="ui">Tap again</span>).
         </li>
         <li>
-          <strong>If the menu won&rsquo;t open:</strong> turn the frame face
-          down and bend back the clips to take off the back. The power button is
-          on the same edge as the charging cable, next to where it plugs in.
-          Hold it down for a full <strong>40 seconds</strong> (count them, even
-          if the screen changes), then let go.
+          <strong>If the menu won&rsquo;t open:</strong> carefully remove the
+          frame backing, locate the power button next to the charging port, and
+          hold the power button for about <strong>40 seconds</strong>.
         </li>
       </ol>
       <p>
-        It doesn&rsquo;t need to be unplugged. The quotes come back within a few
-        minutes.
+        Leave it plugged in. The quotes are back a few minutes after it starts
+        up.
       </p>
 
       <details>
-        <summary>The screen hasn&rsquo;t changed in a while</summary>
-        <p>The clock has stopped. <a href="#restart">Restart it</a>.</p>
-      </details>
-
-      <details>
-        <summary>The time is wrong</summary>
+        <summary>
+          The time is wrong, or the screen hasn&rsquo;t changed in a while
+        </summary>
         <p>
-          If it&rsquo;s a minute or more off, the clock has probably been off
-          Wi-Fi for a while: it corrects its time from the internet once an
-          hour. <a href="#restart">Restart it</a>, and if you then see the
-          e-reader&rsquo;s home screen, join your Wi-Fi again (step 3 of
-          <a href="#setup">Setting it up</a>).
+          The clock sets its time from the internet, so a wrong time usually
+          means it lost Wi-Fi, and a frozen one means the clock has stopped.
+          Either way, <a href="#restart">restart it</a>. If it still shows the
+          e-reader&rsquo;s own screen afterward, join your Wi-Fi again (step 3
+          of <a href="#setup">Setting it up</a>).
         </p>
         <p>
           If the time is off by exactly an hour, or you&rsquo;ve moved to a
@@ -396,29 +406,24 @@
           The screen doesn&rsquo;t respond when I hold my finger on it
         </summary>
         <p>
-          The menu can&rsquo;t help here. Restart it with the power button (see
-          <a href="#restart">Restart it</a>).
+          Carefully remove the frame backing, locate the power button next to
+          the charging port, and hold the power button for about
+          <strong>40 seconds</strong>. It
+          restarts and the quotes come back in a few minutes.
         </p>
       </details>
 
       <details>
-        <summary>
-          I see the e-reader&rsquo;s home screen instead of quotes
-        </summary>
+        <summary>I see the e-reader&rsquo;s own screen instead of quotes</summary>
         <p>
           This is normal for a few minutes after a restart. If it stays, the
-          clock can&rsquo;t reach Wi-Fi: join your network (step 3 of
-          <a href="#setup">Setting it up</a>).
-        </p>
-        <p>
-          After about half an hour the quotes come back even without Wi-Fi, but
-          the clock still needs Wi-Fi to keep good time. Open the menu and tap
-          <span class="ui">Wi-Fi settings</span> to try again.
+          clock can&rsquo;t reach Wi-Fi: tap the top of the screen, then
+          <span class="ui">All Settings</span>, then
+          <span class="ui">Wi-Fi Networks</span>, and join your network.
         </p>
         <p>
           Please don&rsquo;t sign in to an Amazon account or open books on it.
-          It&rsquo;s set up to be just a clock. If a book opens by accident, tap
-          near the top of the screen and tap the house icon to go back home.
+          It&rsquo;s set up to be just a clock.
         </p>
       </details>
 
@@ -426,25 +431,23 @@
         <summary>
           New Wi-Fi: I moved, got a new router, or changed the password
         </summary>
-        <p>You&rsquo;ll have 10 minutes once you start.</p>
         <ol>
           <li>Open the menu (hold a finger on the screen for 2 seconds).</li>
           <li>
-            Tap <span class="ui">Wi-Fi settings</span>. The screen shows these
-            steps while the home screen loads, which can take up to a minute.
+            Tap <span class="ui">Wi-Fi settings</span>. A progress bar shows
+            while the e-reader&rsquo;s own screen loads.
           </li>
           <li>
-            Join your network (step 3 of <a href="#setup">Setting it up</a>).
+            Tap the top of the screen, then
+            <span class="ui">All Settings</span>, then
+            <span class="ui">Wi-Fi Networks</span>, and join your network.
           </li>
         </ol>
         <p>
-          The quotes come back once it&rsquo;s connected. If you change your
-          mind, they come back by themselves after 10 minutes.
-        </p>
-        <p>
-          If the menu won&rsquo;t open, restart it with the power button (see
-          <a href="#restart">Restart it</a>). When the home screen appears, join
-          your network. You&rsquo;ll have about half an hour.
+          The quotes come back once it&rsquo;s connected, or after 10 minutes if
+          no network is joined. If the menu won&rsquo;t open, restart it with
+          the power button and join the network from the screen that comes up.
+          You have about half an hour that way.
         </p>
       </details>
 
@@ -461,8 +464,8 @@
         <summary>It was unplugged</summary>
         <p>
           The battery keeps it going for more than a day. Plug it back in. If
-          the screen is blank or frozen after it has charged for a few minutes,
-          <a href="#restart">restart it</a> with the power button.
+          the screen is blank or frozen, restart it with the power button once
+          it has charged for a few minutes.
         </p>
       </details>
 
@@ -477,16 +480,58 @@
       <details>
         <summary>Old text shows through</summary>
         <p>
-          That&rsquo;s normal for this kind of screen. The clock flashes black
-          on the hour to clear it. If it&rsquo;s still there after the hour,
-          <a href="#restart">restart it</a>.
+          That&rsquo;s normal for an e-ink screen. The clock flashes black on
+          the hour to clear it. If it&rsquo;s still there after the hour,
+          restart it.
         </p>
       </details>
 
-      <footer>
+      <h2 id="credits">Credits</h2>
+      <div class="credits">
         <p>
+          The idea comes from
+          <a href="https://www.instructables.com/Literary-Clock-Made-From-E-reader/">Jaap Meijers&rsquo;s e-reader clock</a>
+          (2018). Quotes come from:
+        </p>
+        <ul>
+          <li>
+            the Guardian readers&rsquo;
+            <a href="https://www.theguardian.com/books/booksblog/2011/apr/21/literary-clock">literary clock</a>
+            (2011)
+          </li>
+          <li>
+            <a href="https://github.com/JohsEnevoldsen/literature-clock">literature-clock</a>
+            by JohsEnevoldsen,
+            <a href="https://creativecommons.org/licenses/by-nc-sa/2.5/">CC BY-NC-SA 2.5</a>
+          </li>
+          <li>
+            <a href="https://github.com/kapoorankush/litclock">litclock</a> by
+            kapoorankush,
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+          </li>
+          <li>
+            <a href="https://github.com/cdmoro/literature-clock">literature-clock</a>,
+            copyright &copy; 2024 Carlos Bonadeo,
+            <a href="https://github.com/cdmoro/literature-clock/blob/main/LICENSE">MIT License</a>
+          </li>
+        </ul>
+        <p>
+          The quotes were edited and filtered for this clock: some trimmed, some
+          removed, a few added, and the Don Quixote quotes replaced with John
+          Ormsby&rsquo;s 1885 translation. If the edited set is ever shared, it
+          will be under the same license,
+          <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
+        </p>
+      </div>
+
+      <footer>
+        <p class="stuck">
           Still stuck? Text the person who gave you the clock. They get an alert
-          when it goes offline, but a quick message helps.
+          when it goes offline, so they may already know.
+        </p>
+        <p>
+          The Quotidian is a one-of-a-kind gift, not a product, and isn&rsquo;t
+          for sale.
         </p>
       </footer>
     </main>
